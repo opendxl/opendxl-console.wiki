@@ -1,6 +1,6 @@
 The "Fabric Monitor" page enables the invocation of DXL services and sending/receiving DXL events via a graphical interface.
 
-<a href="images/fabricmonitor.png"><img src="images/fabricmonitor.png" alt="" width="700px" height="515px"></a>
+![](images/fabricmonitor.png"><img src="images/fabricmonitor.png)
 
 The fabric monitor page is broken into four distinct sections which are detailed below.
 
