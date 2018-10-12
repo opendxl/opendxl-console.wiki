@@ -1,6 +1,6 @@
 A user name and password must be provided to login to the OpenDXL Console.
 
-<img src="images/login.png" alt="" width="700px" height="587px">
+![](images/login.png)
 
 The default login credentials are as follows:
 
