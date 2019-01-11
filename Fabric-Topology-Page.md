@@ -10,5 +10,7 @@ The "Fabric Hierarchy" portion (upper-left) of the fabric topology page contains
 
 ### Broker Information
 
+The "Broker Information" portion (upper-right) contains details about the broker that is currently selected within the hierarchy. This information includes general broker information (IP address, port, etc.) as well as information on the brokers that it is currently connected ("bridged") to.
+
 ### Local Services
 
