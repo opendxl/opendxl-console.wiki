@@ -6,7 +6,7 @@ The fabric topology page is broken into three distinct sections which are detail
 
 ### Fabric Hierarchy
 
-The "Fabric Hierarchy" portion (upper-left) of the fabric topology page contains the brokers that comprise the DXL fabric. The hierarchy updates dynamically, visually displaying how brokers are currently bridged within the fabric. Brokers that are children have established a "bridge" connection to their direct parent.
+The "Fabric Hierarchy" portion (upper-left) of the fabric topology page contains the brokers that comprise the DXL fabric. The hierarchy updates dynamically, visually displaying how brokers are currently bridged within the fabric. Brokers that are children within the hierarchy have established a "bridge" connection to their direct parent.
 
 ### Broker Information
 
