@@ -14,5 +14,5 @@ The "Broker Information" portion (upper-right) contains details about the broker
 
 ### Local Services
 
-The "Local Services" portion (lower-right) contains details about the DXL services that are currently connected to the broker that is selected within the hierarchy. This information includes the topics associated with the service, the last time the service registered with the broker, etc.
+The "Local Services" portion (lower-right) contains details about the DXL services that are currently connected to the broker that is selected within the hierarchy. This information includes the request topics associated with the service, the last time the service registered with the broker, etc.
 
